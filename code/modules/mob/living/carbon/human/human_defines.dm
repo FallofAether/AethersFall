@@ -170,6 +170,9 @@
 
 	var/voice_type = null // LETHALSTONE EDIT: defines what sound pack we use. keep this null so mobs resort to their typical gender typing - preferences set this
 	var/datum/statpack/statpack = null // Lethalstone Port - statpacks for greater customization
+	/// Our statbuy allocation, an associative list of STATKEY_* -> modifier.
+	var/list/statbuy = null
+
 	var/list/statpack_rolls
 	var/list/virtue_records
 	var/list/applied_quirks

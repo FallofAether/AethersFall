@@ -74,6 +74,7 @@
 	character.vampire_headshot_artist_link = vampire_headshot_artist_link
 
 	character.statpack = statpack
+	character.statbuy = sanitize_statbuy(statbuy)
 
 	character.flavortext = flavortext
 	character.pen_name = pen_name

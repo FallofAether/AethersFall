@@ -75,7 +75,9 @@
 		var/mob/living/carbon/human/H = src
 		H.stat_ledger = null
 
-		if (H.statpack)
+		if (H.statbuy)
+			apply_statbuy_to_human(H, H.statbuy)
+		else if (H.statpack)
 			var/list/snapshot = H.snapshot_build()
 			H.statpack.apply_to_human(H, new_player)
 			H.record_build_changes(BUILD_SOURCE_STATPACK, snapshot)
