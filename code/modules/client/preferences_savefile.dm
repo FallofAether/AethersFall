@@ -411,6 +411,10 @@ SAVEFILE UPDATING/VERSIONING - 'Simplified', or rather, more coder-friendly ~Car
 	S["statbuy"] >> loaded_statbuy
 	statbuy = sanitize_statbuy(loaded_statbuy)
 
+/datum/preferences/proc/_load_skillbuy(S)
+	// Sanitized against our age in sanitize_character(), as age isn't loaded yet
+	S["skillbuy"] >> skillbuy
+
 /datum/preferences/proc/_load_virtue(S)
 	var/virtue_type
 	var/virtuetwo_type
@@ -600,6 +604,7 @@ SAVEFILE UPDATING/VERSIONING - 'Simplified', or rather, more coder-friendly ~Car
 	// LETHALSTONE edit: jank-ass load our statpack choice
 	_load_statpack(S)
 	_load_statbuy(S)
+	_load_skillbuy(S)
 
 	_load_gear_list(S)
 
@@ -753,6 +758,7 @@ SAVEFILE UPDATING/VERSIONING - 'Simplified', or rather, more coder-friendly ~Car
 
 	// lists
 	age				= sanitize_inlist(age, pref_species.possible_ages, AGE_ADULT)
+	skillbuy		= sanitize_skillbuy(skillbuy, age)
 	extra_language	= sanitize_inlist(extra_language, GLOB.languages_character_selection, "None") // None just becomes None so it's fine
 	pronouns		= sanitize_inlist(pronouns, GLOB.pronouns_list, THEY_THEM)
 	titles_pref		= sanitize_inlist(titles_pref, GLOB.titles_list, TITLES_M)
@@ -976,6 +982,7 @@ SAVEFILE UPDATING/VERSIONING - 'Simplified', or rather, more coder-friendly ~Car
 	WRITE_FILE(S["clothes_pref"] , clothes_pref)
 	WRITE_FILE(S["statpack"] , statpack.type)
 	WRITE_FILE(S["statbuy"] , statbuy)
+	WRITE_FILE(S["skillbuy"] , serialize_skillbuy(skillbuy))
 	WRITE_FILE(S["virtue"] , virtue.type)
 	WRITE_FILE(S["virtuechoices"] , virtue.picked_choices)
 	WRITE_FILE(S["virtuetwo"], virtuetwo.type)

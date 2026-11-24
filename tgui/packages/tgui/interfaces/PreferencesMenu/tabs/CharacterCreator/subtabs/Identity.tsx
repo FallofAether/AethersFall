@@ -267,6 +267,7 @@ export const SubtabIdentityCardGameplay = () => {
     loadout_tri_cost,
     selected_faith,
     selected_patron,
+    skillbuy_summary,
     statbuy_summary,
     virtue_origin,
   } = data;
@@ -306,6 +307,17 @@ export const SubtabIdentityCardGameplay = () => {
                 onClick={() => setPopupId('Statbuy')}
               >
                 {statbuy_summary}
+              </Button>
+            </LabeledGridList.Item>
+            <LabeledGridList.Item label="Skills">
+              <Button
+                ellipsis
+                fluid
+                icon="bars"
+                tooltip={skillbuy_summary}
+                onClick={() => setPopupId('Skillbuy')}
+              >
+                {`Set Skills - ${skillbuy_summary}`}
               </Button>
             </LabeledGridList.Item>
             <LabeledGridList.Item label="Combat Music">

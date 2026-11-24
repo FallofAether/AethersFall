@@ -75,6 +75,7 @@
 
 	character.statpack = statpack
 	character.statbuy = sanitize_statbuy(statbuy)
+	character.skillbuy = sanitize_skillbuy(skillbuy, age)
 
 	character.flavortext = flavortext
 	character.pen_name = pen_name

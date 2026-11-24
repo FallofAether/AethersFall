@@ -17,6 +17,7 @@
 		"STATBUY_POINTS" = STATBUY_POINTS,
 		"STATBUY_STAT_MIN" = STATBUY_STAT_MIN,
 		"STATBUY_STAT_MAX" = STATBUY_STAT_MAX,
+		"SKILLBUY_MAX_LEVEL" = SKILLBUY_MAX_LEVEL,
 		// Lists
 		"barksounds" = get_barksounds(),
 		"charflaws" = get_charflaws(),
@@ -34,6 +35,7 @@
 		"estate_routes" = get_estate_routes(),
 		"estate_realms" = get_estate_realms(),
 		"preview_backgrounds" = get_preview_bgs(),
+		"skillbuy_categories" = get_skillbuy_categories(),
 		"species" = get_species(),
 		"sprite_accessories" = get_sprite_accessories(),
 		"statbuy_stats" = get_statbuy_stats(),
@@ -209,6 +211,23 @@ Add a new override in your modular folder that looks like this:
 	// icon_states return always gets json_encode'd as assoc despite not being assoc :D
 	for(var/state in GLOB.char_preview_bgs)
 		. += state
+
+/datum/asset/json/preferences/proc/get_skillbuy_categories()
+	. = list()
+	for(var/category in GLOB.skillbuy_categories)
+		var/list/skills = GLOB.skillbuy_categories[category]
+		var/list/skill_data = list()
+		for(var/datum/skill/skill as anything in skills)
+			UNTYPED_LIST_ADD(skill_data, list(
+				"path" = "[skill]",
+				"name" = initial(skill.name),
+				"desc" = initial(skill.desc),
+				"costs" = skills[skill],
+			))
+		UNTYPED_LIST_ADD(., list(
+			"name" = category,
+			"skills" = skill_data,
+		))
 
 /datum/asset/json/preferences/proc/get_species()
 	. = list()

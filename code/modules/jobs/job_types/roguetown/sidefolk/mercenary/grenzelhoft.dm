@@ -66,6 +66,12 @@
 		)
 	H.merctype = 7
 
+/// TESTING: A Doppelsoldner with no skills of its own, so everything comes from character creation skillbuy.
+/datum/advclass/mercenary/grenzelhoft/skillbuy_test
+	name = "Doppelsoldner (Skillbuy Test)"
+	tutorial = "A Doppelsoldner with no class skills, for testing skillbuy. Your skills are whatever you bought in character creation."
+	subclass_skills = list()
+
 /datum/advclass/mercenary/grenzelhoft_halberdier
 	name = "Halberdier"
 	tutorial = "You're an experienced soldier skilled in the use of polearms and axes. Your equals make up the bulk of the mercenary guild's forces."

@@ -124,6 +124,7 @@
 			if(new_age)
 				verbose_pref_log_change(user, "notice", "Age", age, new_age)
 				age = new_age
+				validate_skillbuy(user)
 				switch(age)
 					if(AGE_ADULT)
 						to_chat(user, "You preside in your 'prime', whatever this may be, and gain no bonus nor endure any penalty for your time spent alive.")

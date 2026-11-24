@@ -219,6 +219,7 @@ GLOBAL_LIST_INIT(attack_blip_pref_list, list(
 #define PREFERENCE_POPUP_CUSTOMIZER_SELECT "\"customizer_select\""
 #define PREFERENCE_POPUP_STATPACK "\"statpack\""
 #define PREFERENCE_POPUP_STATBUY "\"statbuy\""
+#define PREFERENCE_POPUP_SKILLBUY "\"skillbuy\""
 #define PREFERENCE_POPUP_TAUR_TYPE "\"taurtype\""
 #define PREFERENCE_POPUP_COMBAT_MUSIC "\"combat_music\""
 #define PREFERENCE_POPUP_MARKING_SELECT "\"marking_select\""
@@ -233,6 +234,20 @@ GLOBAL_LIST_INIT(attack_blip_pref_list, list(
 #define STATBUY_STAT_MIN -3
 /// The highest modifier a single stat can be bought up to
 #define STATBUY_STAT_MAX 3
+
+// Skillbuy
+/// The highest level a skill can be bought up to
+#define SKILLBUY_MAX_LEVEL SKILL_LEVEL_EXPERT
+/// How many skill points an adult character has to spend
+#define SKILLBUY_POINTS_ADULT 20
+/// How many skill points a middle-aged character has to spend
+#define SKILLBUY_POINTS_MIDDLEAGED 26
+/// How many skill points an old character has to spend
+#define SKILLBUY_POINTS_OLD 32
+// The cost of each level of a skill, from Novice up to SKILLBUY_MAX_LEVEL
+#define SKILLBUY_COST_CHEAP list(1, 1, 2, 2)
+#define SKILLBUY_COST_AVERAGE list(1, 2, 2, 4)
+#define SKILLBUY_COST_EXPENSIVE list(2, 2, 4, 8)
 
 // Keep in sync with tgui/packages/tgui/interfaces/PreferencesMenu/popups/Charflaw.tsx#
 #define PREFERENCE_CHARFLAW_APPROVED 0
