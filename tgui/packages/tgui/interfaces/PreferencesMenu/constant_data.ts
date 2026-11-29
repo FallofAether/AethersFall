@@ -36,7 +36,6 @@ export type ConstantData = {
   species: ConstantSpecies[];
   sprite_accessories: Record<Path, ConstantSpriteAccessory>;
   statbuy_stats: ConstantStatbuyStat[];
-  statbuy_stats: ConstantStatbuyStat[];
   statpacks: Record<Path, ConstantStatpack>;
   taur_types: Record<Path, ConstantTaurType>;
   tgui_themes: Record<string, string>;

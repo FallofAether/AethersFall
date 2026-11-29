@@ -30,7 +30,6 @@ GLOBAL_LIST_INIT(skillbuy_categories, list(
 	),
 	"Subterfuge" = list(
 		/datum/skill/misc/sneaking = SKILLBUY_COST_AVERAGE,
-		/datum/skill/misc/stealing = SKILLBUY_COST_AVERAGE,
 		/datum/skill/misc/lockpicking = SKILLBUY_COST_AVERAGE,
 	),
 	"Smithing & Construction" = list(
@@ -58,7 +57,7 @@ GLOBAL_LIST_INIT(skillbuy_categories, list(
 		/datum/skill/craft/ceramics = SKILLBUY_COST_CHEAP,
 		/datum/skill/craft/traps = SKILLBUY_COST_AVERAGE,
 	),
-	"Learning" = list(
+	"Intellectual" = list(
 		/datum/skill/misc/reading = SKILLBUY_COST_AVERAGE,
 		/datum/skill/misc/medicine = SKILLBUY_COST_EXPENSIVE,
 		/datum/skill/craft/alchemy = SKILLBUY_COST_EXPENSIVE,
