@@ -234,6 +234,14 @@ GLOBAL_LIST_INIT(attack_blip_pref_list, list(
 /// The highest modifier a single stat can be bought up to
 #define STATBUY_STAT_MAX 3
 
+// Statbuy
+/// How many points can be spent on stats. Lowering a stat refunds points on top of this.
+#define STATBUY_POINTS 2
+/// The lowest modifier a single stat can be bought down to
+#define STATBUY_STAT_MIN -3
+/// The highest modifier a single stat can be bought up to
+#define STATBUY_STAT_MAX 3
+
 // Keep in sync with tgui/packages/tgui/interfaces/PreferencesMenu/popups/Charflaw.tsx#
 #define PREFERENCE_CHARFLAW_APPROVED 0
 #define PREFERENCE_CHARFLAW_DENIAL_HIDE 1

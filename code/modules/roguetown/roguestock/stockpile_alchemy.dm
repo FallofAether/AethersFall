@@ -29,3 +29,4 @@
 	trade_good_id = TRADE_GOOD_DENDOR_ESSENCE
 	market_target = MARKET_TARGET_RARE
 	category = "Alchemy"
+
