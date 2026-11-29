@@ -16,6 +16,7 @@
 
 		"statpack_name" = statpack.name,
 		"statbuy_summary" = generate_statbuy_string(statbuy),
+		"skillbuy_summary" = generate_skillbuy_string(skillbuy, age),
 		"domhand" = domhand,
 		"combat_music" = (combat_music.shortname ? combat_music.shortname : combat_music.name),
 
@@ -169,6 +170,8 @@
 
 /datum/preferences/proc/virtue_spawn_error(index, datum/virtue/V)
 	if(index == 2)
+		if(!is_virtuous())
+			return "This virtue slot will only be used if no stats are assigned in statbuy."
 		if(!is_virtuous())
 			return "This virtue slot will only be used if no stats are assigned in statbuy."
 

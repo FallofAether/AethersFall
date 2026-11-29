@@ -248,6 +248,7 @@ export type IdentityData = {
 
   statpack_name: string;
   statbuy_summary: string;
+  skillbuy_summary: string;
   domhand: number;
   combat_music: string;
 

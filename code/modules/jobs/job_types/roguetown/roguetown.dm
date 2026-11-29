@@ -170,6 +170,9 @@
 		else
 			// Characters during round start are first equipped before clients are moved into them. This is a bandaid to give an important piece of information correctly to the client
 			addtimer(CALLBACK(GLOBAL_PROC, GLOBAL_PROC_REF(to_chat), H, change_message), 5 SECONDS)
+	// Character creation skills go first, so the job's and subclass's own skills can overwrite them
+	if(!visualsOnly && length(H.skillbuy))
+		apply_skillbuy_to_human(H, H.skillbuy)
 	if(H.mind)
 		if(H.dna)
 			if(H.dna.species)

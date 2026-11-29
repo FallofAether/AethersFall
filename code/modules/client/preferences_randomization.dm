@@ -79,6 +79,7 @@
 	age = initial(age)
 	statpack = new /datum/statpack/wildcard/fated
 	statbuy = get_default_statbuy()
+	skillbuy = list()
 	qsr_pref = initial(qsr_pref)
 	char_toggles = initial(char_toggles)
 	favorite_cuisine = initial(favorite_cuisine)

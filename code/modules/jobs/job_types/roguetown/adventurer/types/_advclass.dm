@@ -138,6 +138,9 @@
 
 	if(length(subclass_skills))
 		for(var/skill in subclass_skills)
+			// Subclass skills overwrite anything bought in character creation
+			if(LAZYACCESS(H.skillbuy, skill))
+				H.adjust_skillrank_down_to(skill, subclass_skills[skill], TRUE)
 			H.adjust_skillrank_up_to(skill, subclass_skills[skill], TRUE)
 
 	H.record_build_changes(BUILD_SOURCE_JOB, snapshot)

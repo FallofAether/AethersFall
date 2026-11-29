@@ -172,7 +172,9 @@
 	var/datum/statpack/statpack = null // Lethalstone Port - statpacks for greater customization
 	/// Our statbuy allocation, an associative list of STATKEY_* -> modifier.
 	var/list/statbuy = null
-
+	/// Our skillbuy allocation, an associative list of /datum/skill typepath -> level. Applied in /datum/outfit/job/roguetown/pre_equip() - preferences set this
+	var/list/skillbuy = null
+	//
 	var/list/statpack_rolls
 	var/list/virtue_records
 	var/list/applied_quirks

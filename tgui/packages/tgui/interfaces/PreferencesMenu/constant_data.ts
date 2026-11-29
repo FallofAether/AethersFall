@@ -14,6 +14,7 @@ export type ConstantData = {
   STATBUY_POINTS: number;
   STATBUY_STAT_MIN: number;
   STATBUY_STAT_MAX: number;
+  SKILLBUY_MAX_LEVEL: number;
   // lists
   barksounds: string[];
   charflaws: Record<Path, ConstantCharflaw>;
@@ -31,6 +32,7 @@ export type ConstantData = {
   estate_routes: ConstantEstateRoute[];
   estate_realms: ConstantEstateRegion[];
   preview_backgrounds: string[];
+  skillbuy_categories: ConstantSkillbuyCategory[];
   species: ConstantSpecies[];
   sprite_accessories: Record<Path, ConstantSpriteAccessory>;
   statbuy_stats: ConstantStatbuyStat[];
@@ -311,6 +313,21 @@ export type ConstantSpriteAccessory = {
   icon: string;
   pixel_x: number;
   preview_states: string[];
+};
+
+/** {@link ConstantData.skillbuy_categories} */
+export type ConstantSkillbuyCategory = {
+  name: string;
+  skills: ConstantSkillbuySkill[];
+};
+
+/** {@link ConstantSkillbuyCategory.skills} */
+export type ConstantSkillbuySkill = {
+  path: Path;
+  name: string;
+  desc: string;
+  /** Cost of each level, starting from Novice */
+  costs: number[];
 };
 
 /** {@link ConstantData.statbuy_stats} */

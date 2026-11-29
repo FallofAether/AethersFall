@@ -20,6 +20,9 @@
 	. = ui_act_popup_patron_select(action, params, ui, state)
 	if(.)
 		return
+	. = ui_act_popup_skillbuy(action, params, ui, state)
+	if(.)
+		return
 	. = ui_act_popup_species(action, params, ui, state)
 	if(.)
 		return
