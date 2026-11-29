@@ -172,6 +172,8 @@
 	if(index == 2)
 		if(!is_virtuous())
 			return "This virtue slot will only be used if no stats are assigned in statbuy."
+		if(!is_virtuous())
+			return "This virtue slot will only be used if no stats are assigned in statbuy."
 
 	if(!virtue_check(V, pref_species))
 		return "Incorrect virtue parameters."

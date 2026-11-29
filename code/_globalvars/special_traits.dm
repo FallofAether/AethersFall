@@ -99,6 +99,9 @@ GLOBAL_LIST_INIT(special_traits, build_special_traits())
 	var/virtuous = FALSE
 	var/species = character.dna.species
 
+	if(istype(player.prefs.selected_patron, /datum/patron/inhumen))
+		heretic = TRUE
+
 	if(player.prefs.is_virtuous())
 		virtuous = TRUE
 

@@ -862,8 +862,10 @@ SAVEFILE UPDATING/VERSIONING - 'Simplified', or rather, more coder-friendly ~Car
 	if(istype(virtue, virtuetwo) && !virtue.stackable)
 		virtuetwo = new /datum/virtue/none
 	if(virtue.virtuous_only && !is_virtuous())
+	if(virtue.virtuous_only && !is_virtuous())
 		virtue = new /datum/virtue/none
 
+	if(!is_virtuous())
 	if(!is_virtuous())
 		virtuetwo = new /datum/virtue/none
 
